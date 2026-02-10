@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Academic Study Plan 2026</title>
+</head>
+<body>
+
+<h1>Academic Study Plan 2026</h1>
+
+<table border="1">
+    <tr>
+        <th></th>
+        <th>Spring</th>
+        <th>Summer</th>
+        <th>Fall</th>
+        <th>Winter</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>ITAN 230</td>
+        <td>ITAN 120</td>
+        <td>ITAN 410</td>
+        <td>ITAN 420</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>ITAN 240</td>
+        <td>ITAN 130</td>
+        <td>ITAN 360</td>
+        <td>ITAN 440</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
